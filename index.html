@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Heart Animation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" src="song.mp3" loop></audio>
+
+    <div id="start-overlay" onclick="startAnimation()">
+        <p>Tap to Screen to Feel Love ❤️</p>
+    </div>
+
+    <div class="time-text" id="countdown-text">0:01</div>
+
+    <div class="display-container" id="main-display">
+        <div class="heart-shape" id="heart-content"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

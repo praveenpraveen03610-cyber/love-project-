@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* Pure Black Background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+#start-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.95);
+    color: #ff69b4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    z-index: 999;
+    cursor: pointer;
+    text-shadow: 0 0 10px #ff69b4;
+    font-family: 'Dancing Script', cursive;
+}
+
+.time-text {
+    color: #ff0000;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
+    z-index: 10;
+}
+
+.display-container {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart-shape {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    animation: heartBeat 1.5s infinite alternate ease-in-out;
+}
+
+.heart-txt {
+    position: absolute;
+    font-size: 0.75rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff69b4, #da70d6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 5px rgba(218, 112, 214, 0.6);
+    white-space: nowrap;
+}
+
+/* Screen 1: Bujjikutty Message Style */
+.bujjikutty-screen {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6rem;
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.5;
+    padding: 20px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    animation: fadeIn 0.5s forwards ease-in-out;
+}
+
+/* Screen 2: Thaniya Varra Name Screen Style */
+.name-screen {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3.5rem;
+    text-align: center;
+    background: linear-gradient(45deg, #ff007f, #ff69b4, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 20px rgba(255, 20, 147, 0.9));
+    animation: balloonPop 0.8s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Animations */
+@keyframes heartBeat {
+    0% { transform: scale(0.95); }
+    100% { transform: scale(1.05); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes balloonPop {
+    0% { transform: scale(0) rotate(-10deg); opacity: 0; }
+    70% { transform: scale(1.15) rotate(3deg); opacity: 0.9; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}

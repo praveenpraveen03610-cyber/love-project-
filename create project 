@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Bujjikutty ❤️</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+background-image:url('photo.jpg');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+font-family:sans-serif;
+color:white;
+}
+
+.box{
+background:rgba(0,0,0,0.6);
+padding:25px;
+border-radius:15px;
+width:80%;
+}
+
+h1{
+font-size:32px;
+margin-bottom:15px;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Hi Bujjikutty ❤️</h1>
+
+<p>
+One time calm ah idha padichu understand pannu...<br><br>
+
+Life la kashtam varathu normal da... aana kashtam vandhuchuna life mudinjudhu nu artham illa.  
+Ippo unakku ellam wrong ah nadakara madhiri feel aagalam. Aana athu permanent illa.  
+
+Romba periya success adicha people ellarum life la neraya thadava fail aagirukanga.  
+Fail aana thaan namma strong aaguvom.  
+
+Nee ippo feel pannura pain ellam oru naal un strength ah maari pogum.  
+Un mela nambikkai vechavanga irukanga… naanum iruken.  
+
+Success late ah varalam… aana kandippa varum.  
+Nee try pannurathu stop pannadha.  
+
+Oru naal nee nenaicha vida periya success achieve pannuva.  
+I always believe in you ❤️
+</p>
+
+</div>
+
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
